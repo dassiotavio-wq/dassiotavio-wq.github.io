@@ -1,0 +1,11 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.pocketlogic.marbledraw.app",
+      "sha256_cert_fingerprints":
+        ["C0:FA:9B:5D:E4:C6:97:88:E8:39:C6:FA:EA:93:E8:8E:74:9E:F8:D7:CA:06:F9:18:FE:68:99:E3:A7:68:CF:61"]
+    }
+  }
+]
